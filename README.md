@@ -8,7 +8,7 @@ I build the whole path from a team's question to a tool they use every week: clo
 
 ---
 
-### Case studies
+### Featured professional projects
 
 Three projects, start to finish: the problem, how it works, the architecture and the results, with the parts I built marked.
 
@@ -35,14 +35,24 @@ Three projects, start to finish: the problem, how it works, the architecture and
 </tr>
 </table>
 
-### More projects
+### Featured personal projects
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| **Did ending remote work push federal employees out?** | Difference-in-differences study on public OPM data for 253 federal sub-agencies after the 2025 return-to-office memo, with every exit split by type and the result stress-tested. Hard-hit agencies lost more people, mostly through the deferred resignation offer rather than ordinary quits. | `Python` `SQL` `DuckDB` `Causal inference` `Tableau` | [Case study](https://vaishnavshubh.github.io/federal-rto-retention-study/) · [Dashboard](https://public.tableau.com/app/profile/shubh.vaishnav/viz/Return-to-officeandRetentionthe2025FederalMandate/Dashboard) · [Code](https://github.com/vaishnavshubh/federal-rto-retention-study) |
+| **Which banks should a card network sign, and on what terms?** | Ranks 5,550 US banks and credit unions as card-issuing prospects from public FDIC, NCUA and Federal Reserve data, then prices each deal from both sides under three outcomes of the Durbin debit-cap court case. Mid-size institutions ($1B-$10B) hold 241 of the top 250 prospects. | `dbt` `BigQuery` `SQL` `Python` `Data Studio` | [Case study](https://vaishnavshubh.github.io/card-issuer-prospecting/) · [Dashboard](https://datastudio.google.com/reporting/3641876d-a56b-4fb7-b1eb-3eab1520eca4) · [Code](https://github.com/vaishnavshubh/card-issuer-prospecting) |
+| **Should a bank approve this small-business default model?** | Builds a simple and a complex default model on 1.17 million real SBA loans, then reviews them like a credit officer and model validator: out-of-time tests, calibration, stability, segments and the Fed 2026 severe recession scenario. Verdict: approve the complex model for 7(a) loans once recalibrated, reject it for 504 loans. | `Python` `SQL` `BigQuery` `LightGBM` `Power BI` | [Case study](https://vaishnavshubh.github.io/sba-credit-model-review/) · [Dashboard](https://vaishnavshubh.github.io/sba-credit-model-review/#dashboard) · [Code](https://github.com/vaishnavshubh/sba-credit-model-review) |
+| **Job-market data pipeline: 2,900+ hiring boards, scored by AI** | Cloud Run jobs that find hiring boards in the Common Crawl index, scrape them four times a day, filter with tested rules, join 740,000+ public employer records in BigQuery, and have Gemini score each new posting with its reasons and red flags. | `GCP` `Cloud Run` `BigQuery` `Python` `Gemini` `Common Crawl` | [Case study](https://vaishnavshubh.github.io/job-market-pipeline/) |
+| **Bankruptcy risk model** | Scores how likely a company is to go bankrupt from its financial ratios on a heavily imbalanced dataset. Tuned XGBoost reached a mean AUC of 0.907, finishing 3rd of 53 teams. | `Python` `XGBoost` `scikit-learn` `pandas` | |
+
+### Featured AI and LLM projects
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
 | **Smart Factory Digital Twin Optimizer** | Three LangGraph agents read a factory twin, flag overloaded stations and propose concrete moves: rebalance work, stage kits, reallocate mobile robots. Served as an API and web UI. | `Python` `LangGraph` `FastAPI` `Docker` `Cloud Run` | [Demo](https://smart-factory-optimizer-655208899943.us-central1.run.app/) · [Code](https://github.com/vaishnavshubh/twin_factory_optimizer) |
-| **Automated job-market data pipeline** | Scheduled Cloud Run job that pulls postings from public ATS APIs (Greenhouse, Lever, Ashby, Workday), de-duplicates them into Google Sheets, mirrors them to BigQuery, scores new ones with Gemini and emails a digest. | `Python` `Cloud Run` `BigQuery` `Sheets API` `Gemini` | Private repo |
 | **FinLit: financial-literacy chatbot** | Walks early-career professionals through budgeting, credit, retirement and student loans. An LLM extracts facts, plain code runs the conversation phases and checks the data, and retrieval grounds the final plan. | `Python` `LLM` `RAG` `LangChain` `Streamlit` | [Demo](https://finlitchatbot.streamlit.app) · [Code](https://github.com/vaishnavshubh/chatbot) |
-| **Bankruptcy risk model** | Scores how likely a company is to go bankrupt from its financial ratios on a heavily imbalanced dataset. Tuned XGBoost reached a mean AUC of 0.907, finishing 3rd of 53 teams. | `Python` `XGBoost` `scikit-learn` `pandas` | |
+
+More on my portfolio's [AI projects page](https://vaishnavshubh.github.io/ai-projects/).
 
 ### Experience
 
@@ -61,4 +71,4 @@ Three projects, start to finish: the problem, how it works, the architecture and
 
 ---
 
-The quickest way to reach me is [email](mailto:shubh.vaishnav.sv@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shubh-vaishnav/). Want to walk through a case study? [Book a time](https://calendar.app.google/M8kzPVZa2xcadzhq6).
+The quickest way to reach me is [email](mailto:shubh.vaishnav.sv@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shubh-vaishnav/). Want to walk through one of my projects? [Book a time](https://calendar.app.google/M8kzPVZa2xcadzhq6).
