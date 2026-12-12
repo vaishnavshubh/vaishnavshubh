@@ -63,11 +63,12 @@ More on my portfolio's [AI projects page](https://vaishnavshubh.github.io/ai-pro
 
 ### Skills
 
-- **Data engineering:** `Python` `SQL` `ETL / ELT` `Data warehousing` `Data validation` `pandas`
-- **Cloud:** `BigQuery` `Cloud Run` `Cloud Scheduler` `Cloud Storage` `Azure Data Lake` `Azure SQL` `Docker`
-- **Analytics and BI:** `Power BI` `Dashboards` `Shiny for Python` `Excel` `A/B testing`
-- **Applied AI and ML:** `LLM document parsing` `Claude API` `RAG` `LangGraph` `LangChain` `XGBoost` `scikit-learn`
-- **Working with people:** `Requirements discovery` `Client liaison` `Team leadership` `User training`
+- **Data engineering:** `Python` `SQL` `dbt` `ETL / ELT` `Data warehousing` `DuckDB` `Web scraping` `APIs` `Data validation` `pytest` `pandas` `NumPy`
+- **Cloud and deployment:** `BigQuery` `Cloud Run` `Cloud Scheduler` `Cloud Storage` `Azure Data Lake` `Azure SQL` `Docker` `GitHub Actions` `FastAPI` `Streamlit` `Git and GitHub`
+- **Analytics and BI:** `Power BI and DAX` `Tableau` `Looker Studio` `Shiny for Python` `Excel` `Dashboards` `Exploratory analysis` `A/B testing`
+- **Statistics and modeling:** `Causal inference` `Difference-in-differences` `Event studies` `Regression` `statsmodels` `Forecasting` `Clustering` `Model validation` `Stress testing` `SHAP`
+- **Applied AI and ML:** `LLM document parsing` `Claude API` `Gemini` `RAG` `Multi-agent systems` `LangGraph` `LangChain` `LightGBM` `XGBoost` `scikit-learn`
+- **Working with people:** `Requirements discovery` `Client liaison` `Stakeholder interviews` `Team leadership` `User training` `Documentation`
 
 ---
 
